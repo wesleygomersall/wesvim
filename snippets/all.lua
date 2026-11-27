@@ -25,6 +25,10 @@ return {
         t("wesley.gomersall@iehinc.com")
     ),
 
+	s({trig = "formatMarkdown", desc = "Vim markdown format"},
+        t("<!-- vim: set ft=markdown: -->")
+    ),
+
 }, {
     -- autotriggered snippets
     

@@ -46,4 +46,8 @@ return {
         { t('```'), i(1), t('```') }, {condition = conditions.line_end}
     ),
 
+	s({trig = '<!--', desc = 'Markdown Comment'},
+        { t('<!-- '), i(1), t(' -->') }
+    ),
+
 }
