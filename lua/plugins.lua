@@ -22,7 +22,15 @@ return {
     },
 
     -- Colorscheme
-    {"bluz71/vim-moonfly-colors", name = "moonfly", lazy = false, priority = 1000},
+    {
+        "bluz71/vim-moonfly-colors", 
+        name = "moonfly", 
+        lazy = false, 
+        priority = 1000,
+        config = function()
+            vim.g.moonflyTransparent = true
+        end
+    },
 
     -- Bufferline
     {'akinsho/bufferline.nvim',
@@ -72,6 +80,17 @@ return {
 
     -- Auto Pairs for parantheses and quotes
     -- {"windwp/nvim-autopairs"},
+
+    {
+        "snakemake/snakemake",
+        ft = "snakemake",
+        config = function(plugin)
+            vim.opt.rtp:append(plugin.dir .. "/misc/vim")
+        end,
+        init = function(plugin)
+            require("lazy.core.loader").ftdetect(plugin.dir .. "/misc/vim")
+        end,
+    },
 
     -- treesitter
     {"nvim-treesitter/nvim-treesitter"},
